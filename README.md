@@ -18,7 +18,6 @@ I build Minecraft mods and server plugins, Discord and Telegram bots, and tools 
 | Project | What it does |
 | --- | --- |
 | **SPworlds Court Bot** | Telegram bot for looking up player court cases and reviewing case history and risk indicators. [Repository](https://github.com/K2zik/SPworlds-court-bot) |
-| **BaboStyle** | Parses and analyzes court cases on SPworlds. |
 | **LawsuitsSP** | Provides player background checks for SPworlds servers. |
 | **Asuka** and **Suisei** | Discord bots for server management. Asuka was my first bot, and Suisei expanded the set of tools for server owners. |
 | **SMPParser** and **Minecraft UUID Parser** | Collect SMP player data and look up Minecraft UUIDs by username. [SMPParser](https://github.com/K2zik/SMPParser) · [UUID Parser](https://github.com/K2zik/Minecraft-UUID-parser) |
