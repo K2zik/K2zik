@@ -30,9 +30,9 @@ I build Minecraft mods and server plugins, Discord and Telegram bots, and tools 
 
 ## Tech stack
 
-- **Languages** — Java, Python, TypeScript, JavaScript, SQL, C#, C++
-- **Web** — React, Next.js, Tailwind CSS, HTML, CSS
-- **Backend and data** — Node.js, Flask, .NET, PostgreSQL, Redis, Supabase, JWT
-- **Platforms and deployment** — Fabric, Paper, Folia, Spigot, Discord, Telegram, Docker, Vercel
+- **Languages** - Java, Python, TypeScript, JavaScript, SQL, C#, C++
+- **Web** - React, Next.js, Tailwind CSS, HTML, CSS
+- **Backend and data** - Node.js, Flask, .NET, PostgreSQL, Redis, Supabase, JWT
+- **Platforms and deployment** - Fabric, Paper, Folia, Spigot, Discord, Telegram, Docker, Vercel
 
 [Browse all repositories](https://github.com/K2zik?tab=repositories)
