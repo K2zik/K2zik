@@ -1,53 +1,39 @@
 # Hi, I’m K1zik! 🚀
 
-### 🛠 About Me
-I code all sorts of things, automate tasks, and build convenient tools for servers.  
-I love writing code that makes life easier!
+I build Minecraft mods and server plugins, Discord and Telegram bots, and tools that automate everyday tasks. Lately I’ve been working in Java on tools for Minecraft players and server admins.
 
----
+## Minecraft mods and plugins
 
-### 🔧 My Projects
+| Project | What it does |
+| --- | --- |
+| **ExplosionProtector** | Protects player-placed blocks from explosions while letting natural terrain break. [Repository](https://github.com/K2zik/ExplosionProtector) |
+| **GriefScan** | Flags potentially destructive actions, such as lava or TNT placement, and sends alerts to Discord. [Repository](https://github.com/K2zik/GriefScan) |
+| **NCS Block** | Disables Noobs Container Searcher features that some Minecraft servers prohibit. [Repository](https://github.com/K2zik/NCS-block) |
+| **TurnItDown** | Fabric mod for adjusting jukebox playback volume from Minecraft’s CustomDiscs plugin, with feedback on the HUD. [Repository](https://github.com/K2zik/TurnItDown) |
+| **DiscordAuth** | Pairs a Minecraft plugin with a Discord bot for authentication. |
+| **NoSos** | Uses heatmaps to flag unusual movement patterns and surfaces them through a Telegram bot. |
 
-* 🏷 **Minecraft-UUID-parser** — parses UUIDs from player nicknames
-* 🌐 **SMPParser** — a tool for collecting data about players on SMP Minecraft servers
-* 🚫 **black-list-site** — web app for managing a blacklist of cities on Minecraft servers
-* 📝 **MyPasteBin** — a custom PasteBin with Python and HTML support
-* 🎨 **HueSos** — IP logger project using Flask and PostgreSQL
-* 🤖 **NoSos** — heatmap integration for movement anomalies with a Telegram bot
-* 🔐 **UnSos** — a data encryption tool
-* 🪙 **DiscordAuth** — Minecraft plugin + discord bot for authentication purposes
-* 💥 **ExplosionProtector** — Minecraft plugin that prevents blocks that player placed breaking via explosion
-* 🤖 **Asuka Discord Bot** — First attempt in discord helping bots
-* 🌟 **Suisei** — More advanced discord bot that has many features that help server owner
-* 🛠️ **SPmWork** — Freelance platform on minecraft server SPmini (DECOMMISIONED)
-* 😼 **BaboStyle** — Double project parser + analyzer of Court cases on Spworlds servers
-* ⚔️ **LawsuitsSP bot** — Background checking bot for SPworlds servers
-* 🕷️ **WebCrawler** — a web crawler
+## Bots, web apps, and automation
 
+| Project | What it does |
+| --- | --- |
+| **SPworlds Court Bot** | Telegram bot for looking up player court cases and reviewing case history and risk indicators. [Repository](https://github.com/K2zik/SPworlds-court-bot) |
+| **BaboStyle** | Parses and analyzes court cases on SPworlds. |
+| **LawsuitsSP** | Provides player background checks for SPworlds servers. |
+| **Asuka** and **Suisei** | Discord bots for server management. Asuka was my first bot, and Suisei expanded the set of tools for server owners. |
+| **SMPParser** and **Minecraft UUID Parser** | Collect SMP player data and look up Minecraft UUIDs by username. [SMPParser](https://github.com/K2zik/SMPParser) · [UUID Parser](https://github.com/K2zik/Minecraft-UUID-parser) |
+| **Black List Site** | Manages a list of blacklisted cities on Minecraft servers. [Repository](https://github.com/K2zik/black-list-site) |
+| **MyPasteBin** | A paste-sharing app with support for Python and HTML snippets. [Repository](https://github.com/K2zik/MyPasteBin) |
+| **FileSorting** | Automatically sorts downloaded files into folders by category. [Repository](https://github.com/K2zik/FileSorting) |
+| **WebCrawler** and **UnSos** | A web crawler and a separate data encryption tool. [WebCrawler](https://github.com/K2zik/Webcrawler) · [UnSos](https://github.com/K2zik/UnSos) |
+| **HueSos** | An IP logging project built with Flask and PostgreSQL. |
+| **SPmWork** | A discontinued marketplace for freelance work on SPmini. |
 
----
+## Tech stack
 
-### 🧰 Tech Stack & Tools
+- **Languages** — Java, Python, TypeScript, JavaScript, SQL, C#, C++
+- **Web** — React, Next.js, Tailwind CSS, HTML, CSS
+- **Backend and data** — Node.js, Flask, .NET, PostgreSQL, Redis, Supabase, JWT
+- **Platforms and deployment** — Fabric, Paper, Folia, Spigot, Discord, Telegram, Docker, Vercel
 
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
-![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-teal?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-purple?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-blue?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-Deploy-black?style=for-the-badge&logo=vercel&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-Authentication-ff69b4?style=for-the-badge&logo=json-web-tokens)
-![Discord](https://img.shields.io/badge/Discord-Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-red?style=for-the-badge&logo=redis&logoColor=white)
+[Browse all repositories](https://github.com/K2zik?tab=repositories)
